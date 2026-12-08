@@ -51,6 +51,7 @@ const projectsData = [
     category: "fullstack",
     featured: true,
     badge: "Real Estate",
+    image: "/projects/saffron-city.webp",
     description: "Official real estate portal for Saffron City Islamabad & Rawalpindi featuring residential and commercial plot details, payment plans, and project updates.",
     tags: ["Real Estate", "Web Portal", "Payment Plans", "Responsive UI"],
     link: "https://saffroncity.org/",
