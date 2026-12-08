@@ -10,6 +10,8 @@ const GithubIcon = ({ size = 16 }) => (
   </svg>
 );
 
+const GITHUB_PROFILE_URL = "https://github.com/syedsahilshah1";
+
 const projectsData = [
 
   {
@@ -20,7 +22,7 @@ const projectsData = [
     description: "The most advanced automation machine in the world for closing real estate deals. It automates the entire sales pipeline, from lead generation to deal closing, also for inventry management system.",
     tags: ["Next Js", "Typescript", "Tailwind CSS", "laravel", "AI", "AI Development", "AI Automation", "AI SAAS", "Real Estate", "Real Estate CRM", "Real Estate Automation", "Real Estate SAAS", "Automation", "SAAS", "AI Agent", "AI Automation Agent"],
     link: "http://3.109.200.130/",
-    github: "Private Code"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Faisal Hills Islamabad Portal",
@@ -30,7 +32,7 @@ const projectsData = [
     description: "Faisal Hills is a real estate website for booking plots and getting information about the society.",
     tags: ["Next Js", "Typescript", "Laravel", "Mysql"],
     link: "https://faisalhillsislamabadfh.com/",
-    github: "Private Code"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Faisal Heights Islamabad",
@@ -41,7 +43,7 @@ const projectsData = [
     description: "Official real estate portal for Faisal Heights luxury apartments in Block D, Faisal Hills Islamabad featuring unit comparisons, floor rates, and 6-year payment plans.",
     tags: ["Real Estate", "Booking Portal", "Responsive Web", "UI/UX"],
     link: "https://faisalheights2.com/",
-    github: null
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Saffron City Islamabad",
@@ -51,7 +53,7 @@ const projectsData = [
     description: "Official real estate portal for Saffron City Islamabad & Rawalpindi featuring residential and commercial plot details, payment plans, and project updates.",
     tags: ["Real Estate", "Web Portal", "Payment Plans", "Responsive UI"],
     link: "https://saffroncity.org/",
-    github: null
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "SmartAi Travel Planner",
@@ -60,8 +62,8 @@ const projectsData = [
     badge: "Final Year Project",
     description: "AI-powered travel planning platform that generates personalized travel itineraries, budgeting recommendations, and route maps.",
     tags: ["React", "AI API", "Tailwind CSS", "Vite"],
-    link: "https://github.com/syedsahilshah1/SmartAI-travel-planner",
-    github: "https://github.com/syedsahilshah1/SmartAI-travel-planner"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Digital Kohat Platform",
@@ -71,7 +73,7 @@ const projectsData = [
     description: "Official digital platform for Kohat city providing administrative information, local services directory, and public news updates.",
     tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
     link: "https://kohat.online/",
-    github: null
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Job Portal (Jobs Daily PK)",
@@ -82,7 +84,7 @@ const projectsData = [
     description: "Full-fledged recruitment and career portal connecting job seekers with employers featuring resume uploads and job alerts.",
     tags: ["Laravel", "PHP", "MySQL", "Bootstrap"],
     link: "https://jobsdaily.pk/",
-    github: null
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "SahilDev HRM System",
@@ -93,7 +95,7 @@ const projectsData = [
     description: "Human Resource Management system for tracking employee attendance, payroll processing, leave requests, and performance metrics.",
     tags: ["React", "Firebase", "Tailwind CSS"],
     link: "https://sahil-dev-hrm.vercel.app/",
-    github: "https://github.com/syedsahilshah1/SahilDev-HRM-"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "AI Health Care Navigator",
@@ -104,7 +106,7 @@ const projectsData = [
     description: "AI-based healthcare navigation tool for initial symptom assessment and doctor recommendation in Pakistan.",
     tags: ["React", "AI Integration", "Tailwind", "Vite"],
     link: "https://aihealthnavigate.lovable.app/",
-    github: "https://github.com/syedsahilshah1/AIHealthCare"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Smart AI Application",
@@ -115,7 +117,7 @@ const projectsData = [
     description: "Multi-utility AI web application providing smart assistant solutions, text processing, and interactive AI responses.",
     tags: ["React", "OpenAI API", "Vite", "CSS3"],
     link: "https://smartai-hx1y.vercel.app/",
-    github: "https://github.com/syedsahilshah1/smartai"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Rescue 1122 Kohat Division",
@@ -126,7 +128,7 @@ const projectsData = [
     description: "Emergency dispatch and station management dashboard prototype developed at Innovative Design Company for Rescue 1122 Kohat Division operations.",
     tags: ["React", "Firebase", "Analytics", "Leaflet Maps"],
     link: "https://rescue-1122-kohat-division-prototyp.vercel.app/",
-    github: "https://github.com/syedsahilshah1/-Rescue-1122-Kohat-Division-Prototype"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "E-Commerce Ecosystem",
@@ -135,8 +137,8 @@ const projectsData = [
     badge: "Full Stack",
     description: "Complete modern online shopping platform with cart management, order checkout, product inventory, and payment integration.",
     tags: ["React", "PHP", "Laravel", "MySQL"],
-    link: "https://github.com/syedsahilshah1/e-commerce-ecosystem",
-    github: "https://github.com/syedsahilshah1/e-commerce-ecosystem"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Doctor's Appointment Booking",
@@ -145,8 +147,8 @@ const projectsData = [
     badge: "Healthcare",
     description: "Web application for patients to schedule medical appointments, view doctor availability, and manage consultation records.",
     tags: ["React", "PHP", "MySQL", "REST API"],
-    link: "https://github.com/syedsahilshah1/doctor-appointment",
-    github: "https://github.com/syedsahilshah1/doctor-appointment"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Student Record Management (SRMS)",
@@ -157,7 +159,7 @@ const projectsData = [
     description: "Comprehensive Web Application for academic institutions to manage student enrollment, course grading, and transcripts.",
     tags: ["React", "Vite", "Firebase", "CSS Modules"],
     link: "https://student-record-management-system-iota.vercel.app/",
-    github: "https://github.com/syedsahilshah1/Student-record-management-system-"
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "POS-Mart (Retail Point of Sale)",
@@ -167,8 +169,8 @@ const projectsData = [
     image: "/projects/pos-mart.webp",
     description: "Point of Sale retail management software for barcode scanning, receipt generation, and inventory ledger tracking.",
     tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
-    link: "https://github.com/syedsahilshah1/POS-mart",
-    github: "https://github.com/syedsahilshah1/POS-mart"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Digital Smart Cities Hub (KIC)",
@@ -177,8 +179,8 @@ const projectsData = [
     badge: "Smart City",
     description: "Urban planning and municipal services dashboard created for smart city infrastructure management and citizen reports.",
     tags: ["React", "Tailwind", "JavaScript", "Chart.js"],
-    link: "https://github.com/syedsahilshah1/Digital-Smart-Cities-Hub",
-    github: "https://github.com/syedsahilshah1/Digital-Smart-Cities-Hub"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "SIM (Smart Installment Manager)",
@@ -187,8 +189,8 @@ const projectsData = [
     badge: "FinTech",
     description: "Financial tracking tool for managing monthly customer installments, payment schedules, and automated balance reminders.",
     tags: ["React", "Firebase", "JavaScript"],
-    link: "https://github.com/syedsahilshah1/SIM",
-    github: "https://github.com/syedsahilshah1/SIM"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "Superadmin Control Center",
@@ -197,8 +199,8 @@ const projectsData = [
     badge: "Admin Dashboard",
     description: "Multi-tenant administration platform for monitoring server metrics, managing user permissions, and audit logs.",
     tags: ["React", "Chart.js", "REST API"],
-    link: "https://github.com/syedsahilshah1/superadmin-dashboard",
-    github: "https://github.com/syedsahilshah1/superadmin-dashboard"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   },
   {
     name: "PK IT Jobs Platform",
@@ -207,10 +209,37 @@ const projectsData = [
     badge: "Job Engine",
     description: "Aggregator system for tech roles across Pakistan with company profiles and specialized job filtering.",
     tags: ["Laravel", "MySQL", "Tailwind CSS"],
-    link: "https://github.com/syedsahilshah1/PK-IT-Jobs",
-    github: "https://github.com/syedsahilshah1/PK-IT-Jobs"
+    link: GITHUB_PROFILE_URL,
+    github: GITHUB_PROFILE_URL
   }
 ];
+
+const MAX_VISIBLE_TAGS = 4;
+
+const ProjectTags = ({ tags }) => {
+  const [expanded, setExpanded] = useState(false);
+  const hasMore = tags.length > MAX_VISIBLE_TAGS;
+  const visibleTags = expanded || !hasMore ? tags : tags.slice(0, MAX_VISIBLE_TAGS);
+
+  return (
+    <div className="project-tags-list">
+      {visibleTags.map((tag) => (
+        <span key={tag} className="tech-tag">
+          {tag}
+        </span>
+      ))}
+      {hasMore && (
+        <button
+          type="button"
+          className="tech-tag tech-tag-more"
+          onClick={() => setExpanded((prev) => !prev)}
+        >
+          {expanded ? "Show less" : `+${tags.length - MAX_VISIBLE_TAGS} more`}
+        </button>
+      )}
+    </div>
+  );
+};
 
 const ProjectPreview = ({ project }) => {
   const [imgFailed, setImgFailed] = useState(false);
@@ -363,13 +392,7 @@ const Projects = () => {
               <h3 className="project-title">{proj.name}</h3>
               <p className="project-description">{proj.description}</p>
 
-              <div className="project-tags-list">
-                {proj.tags.map((tag) => (
-                  <span key={tag} className="tech-tag">
-                    {tag}
-                  </span>
-                ))}
-              </div>
+              <ProjectTags tags={proj.tags} />
 
               <div className="project-card-footer">
                 <a
@@ -384,23 +407,17 @@ const Projects = () => {
                   <ExternalLink size={15} />
                 </a>
 
-                {proj.github ? (
-                  <a
-                    href={proj.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-card-link github-link"
-                    aria-label={`View Source Code for ${proj.name}`}
-                    title={`View Source Code for ${proj.name}`}
-                  >
-                    <GithubIcon size={16} />
-                    <span>Code</span>
-                  </a>
-                ) : (
-                  <span className="private-repo-badge" title="Proprietary client project">
-                    Private Code
-                  </span>
-                )}
+                <a
+                  href={proj.github || GITHUB_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-card-link github-link"
+                  aria-label={`Private Code — Visit GitHub profile for ${proj.name}`}
+                  title="Private Code — Visit GitHub Profile"
+                >
+                  <GithubIcon size={16} />
+                  <span>Private Code</span>
+                </a>
               </div>
             </div>
           </ScrollReveal>
