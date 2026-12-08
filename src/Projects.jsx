@@ -33,6 +33,27 @@ const projectsData = [
     github: "Private Code"
   },
   {
+    name: "Faisal Heights Islamabad",
+    category: "fullstack",
+    featured: true,
+    badge: "Real Estate",
+    image: "/projects/faisal-heights-2.webp",
+    description: "Official real estate portal for Faisal Heights luxury apartments in Block D, Faisal Hills Islamabad featuring unit comparisons, floor rates, and 6-year payment plans.",
+    tags: ["Real Estate", "Booking Portal", "Responsive Web", "UI/UX"],
+    link: "https://faisalheights2.com/",
+    github: null
+  },
+  {
+    name: "Saffron City Islamabad",
+    category: "fullstack",
+    featured: true,
+    badge: "Real Estate",
+    description: "Official real estate portal for Saffron City Islamabad & Rawalpindi featuring residential and commercial plot details, payment plans, and project updates.",
+    tags: ["Real Estate", "Web Portal", "Payment Plans", "Responsive UI"],
+    link: "https://saffroncity.org/",
+    github: null
+  },
+  {
     name: "SmartAi Travel Planner",
     category: "ai",
     featured: true,
