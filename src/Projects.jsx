@@ -29,6 +29,7 @@ const projectsData = [
     category: "Full stack Website",
     featured: true,
     badge: "Real Estate",
+    image: "/projects/faisal-hills.webp",
     description: "Faisal Hills is a real estate website for booking plots and getting information about the society.",
     tags: ["Next Js", "Typescript", "Laravel", "Mysql"],
     link: "https://faisalhillsislamabadfh.com/",
