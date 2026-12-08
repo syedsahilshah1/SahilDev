@@ -920,6 +920,99 @@ body {
   border-left: 4px solid var(--primary);
 }
 
+.project-preview-wrapper {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 0.9rem;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.9);
+  text-decoration: none;
+}
+
+.project-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.project-card-modern:hover .project-preview-img {
+  transform: scale(1.04);
+}
+
+.project-preview-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  padding: 0.75rem;
+  background: linear-gradient(180deg, transparent 50%, rgba(2, 6, 23, 0.72) 100%);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.project-preview-wrapper:hover .project-preview-overlay {
+  opacity: 1;
+}
+
+.project-preview-placeholder {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(99, 102, 241, 0.22), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.18), transparent 55%),
+    linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(30, 41, 59, 0.9));
+}
+
+.project-preview-placeholder-inner {
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.45rem;
+}
+
+.project-preview-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(99, 102, 241, 0.18);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  color: #a5b4fc;
+}
+
+.project-preview-placeholder-title {
+  color: #f8fafc;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  max-width: 90%;
+}
+
+.project-preview-placeholder-sub {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
 .card-top-bar {
   display: flex;
   justify-content: space-between;

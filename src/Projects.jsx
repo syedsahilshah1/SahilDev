@@ -57,6 +57,7 @@ const projectsData = [
     category: "fullstack",
     featured: true,
     badge: "Live Product",
+    image: "/projects/jobs-daily-pk.webp",
     description: "Full-fledged recruitment and career portal connecting job seekers with employers featuring resume uploads and job alerts.",
     tags: ["Laravel", "PHP", "MySQL", "Bootstrap"],
     link: "https://jobsdaily.pk/",
@@ -67,6 +68,7 @@ const projectsData = [
     category: "saas",
     featured: true,
     badge: "SaaS App",
+    image: "/projects/sahildev-hrm.webp",
     description: "Human Resource Management system for tracking employee attendance, payroll processing, leave requests, and performance metrics.",
     tags: ["React", "Firebase", "Tailwind CSS"],
     link: "https://sahil-dev-hrm.vercel.app/",
@@ -77,6 +79,7 @@ const projectsData = [
     category: "ai",
     featured: true,
     badge: "AI Medical",
+    image: "/projects/ai-healthcare.webp",
     description: "AI-based healthcare navigation tool for initial symptom assessment and doctor recommendation in Pakistan.",
     tags: ["React", "AI Integration", "Tailwind", "Vite"],
     link: "https://aihealthnavigate.lovable.app/",
@@ -87,6 +90,7 @@ const projectsData = [
     category: "ai",
     featured: false,
     badge: "AI Tool",
+    image: "/projects/smart-ai-app.webp",
     description: "Multi-utility AI web application providing smart assistant solutions, text processing, and interactive AI responses.",
     tags: ["React", "OpenAI API", "Vite", "CSS3"],
     link: "https://smartai-hx1y.vercel.app/",
@@ -97,6 +101,7 @@ const projectsData = [
     category: "saas",
     featured: true,
     badge: "Innovative Design Co.",
+    image: "/projects/rescue-1122.webp",
     description: "Emergency dispatch and station management dashboard prototype developed at Innovative Design Company for Rescue 1122 Kohat Division operations.",
     tags: ["React", "Firebase", "Analytics", "Leaflet Maps"],
     link: "https://rescue-1122-kohat-division-prototyp.vercel.app/",
@@ -127,6 +132,7 @@ const projectsData = [
     category: "saas",
     featured: false,
     badge: "Education",
+    image: "/projects/srms.webp",
     description: "Comprehensive Web Application for academic institutions to manage student enrollment, course grading, and transcripts.",
     tags: ["React", "Vite", "Firebase", "CSS Modules"],
     link: "https://student-record-management-system-iota.vercel.app/",
@@ -137,6 +143,7 @@ const projectsData = [
     category: "saas",
     featured: false,
     badge: "Business SaaS",
+    image: "/projects/pos-mart.webp",
     description: "Point of Sale retail management software for barcode scanning, receipt generation, and inventory ledger tracking.",
     tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
     link: "https://github.com/syedsahilshah1/POS-mart",
@@ -183,6 +190,57 @@ const projectsData = [
     github: "https://github.com/syedsahilshah1/PK-IT-Jobs"
   }
 ];
+
+const ProjectPreview = ({ project }) => {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  if (project.image && !imgFailed) {
+    return (
+      <a
+        href={project.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="project-preview-wrapper"
+        aria-label={`Open ${project.name}`}
+      >
+        <img
+          src={project.image}
+          alt={`${project.name} preview`}
+          className="project-preview-img"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="600"
+          onError={() => setImgFailed(true)}
+        />
+        <span className="project-preview-overlay">
+          <span>Open Project</span>
+          <ExternalLink size={14} />
+        </span>
+      </a>
+    );
+  }
+
+  return (
+    <a
+      href={project.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="project-preview-wrapper project-preview-placeholder"
+      aria-label={`Open ${project.name}`}
+    >
+      <div className="project-preview-placeholder-inner">
+        <span className="project-preview-icon-badge">
+          <Code size={22} />
+        </span>
+        <span className="project-preview-placeholder-title">{project.name}</span>
+        <span className="project-preview-placeholder-sub">
+          {project.badge || "Project Preview"}
+        </span>
+      </div>
+    </a>
+  );
+};
 
 const categoryFilters = [
   { id: "all", label: "All Projects" },
@@ -270,6 +328,8 @@ const Projects = () => {
             delay={0.06 * (idx % 6)}
           >
             <div className={`project-card-modern ${proj.featured ? "is-featured" : ""}`}>
+              <ProjectPreview project={proj} />
+
               <div className="card-top-bar">
                 <span className="project-badge">{proj.badge || "Project"}</span>
                 {proj.featured && (
