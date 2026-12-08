@@ -13,20 +13,9 @@ const GithubIcon = ({ size = 16 }) => (
 const GITHUB_PROFILE_URL = "https://github.com/syedsahilshah1";
 
 const projectsData = [
-
-  {
-    name: "CRM for realEstate",
-    category: "Ai Automation and SAAS",
-    featured: true,
-    badge: "Automated closing machine",
-    description: "The most advanced automation machine in the world for closing real estate deals. It automates the entire sales pipeline, from lead generation to deal closing, also for inventry management system.",
-    tags: ["Next Js", "Typescript", "Tailwind CSS", "laravel", "AI", "AI Development", "AI Automation", "AI SAAS", "Real Estate", "Real Estate CRM", "Real Estate Automation", "Real Estate SAAS", "Automation", "SAAS", "AI Agent", "AI Automation Agent"],
-    link: "http://3.109.200.130/",
-    github: GITHUB_PROFILE_URL
-  },
   {
     name: "Faisal Hills Islamabad Portal",
-    category: "Full stack Website",
+    category: "fullstack",
     featured: true,
     badge: "Real Estate",
     image: "/projects/faisal-hills.webp",
@@ -55,26 +44,6 @@ const projectsData = [
     description: "Official real estate portal for Saffron City Islamabad & Rawalpindi featuring residential and commercial plot details, payment plans, and project updates.",
     tags: ["Real Estate", "Web Portal", "Payment Plans", "Responsive UI"],
     link: "https://saffroncity.org/",
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "SmartAi Travel Planner",
-    category: "ai",
-    featured: true,
-    badge: "Final Year Project",
-    description: "AI-powered travel planning platform that generates personalized travel itineraries, budgeting recommendations, and route maps.",
-    tags: ["React", "AI API", "Tailwind CSS", "Vite"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "Digital Kohat Platform",
-    category: "fullstack",
-    featured: true,
-    badge: "Nov 2025 - Jul 2026",
-    description: "Official digital platform for Kohat city providing administrative information, local services directory, and public news updates.",
-    tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
-    link: "https://kohat.online/",
     github: GITHUB_PROFILE_URL
   },
   {
@@ -133,26 +102,6 @@ const projectsData = [
     github: GITHUB_PROFILE_URL
   },
   {
-    name: "E-Commerce Ecosystem",
-    category: "fullstack",
-    featured: false,
-    badge: "Full Stack",
-    description: "Complete modern online shopping platform with cart management, order checkout, product inventory, and payment integration.",
-    tags: ["React", "PHP", "Laravel", "MySQL"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "Doctor's Appointment Booking",
-    category: "fullstack",
-    featured: false,
-    badge: "Healthcare",
-    description: "Web application for patients to schedule medical appointments, view doctor availability, and manage consultation records.",
-    tags: ["React", "PHP", "MySQL", "REST API"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
     name: "Student Record Management (SRMS)",
     category: "saas",
     featured: false,
@@ -171,46 +120,6 @@ const projectsData = [
     image: "/projects/pos-mart.webp",
     description: "Point of Sale retail management software for barcode scanning, receipt generation, and inventory ledger tracking.",
     tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "Digital Smart Cities Hub (KIC)",
-    category: "saas",
-    featured: false,
-    badge: "Smart City",
-    description: "Urban planning and municipal services dashboard created for smart city infrastructure management and citizen reports.",
-    tags: ["React", "Tailwind", "JavaScript", "Chart.js"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "SIM (Smart Installment Manager)",
-    category: "saas",
-    featured: false,
-    badge: "FinTech",
-    description: "Financial tracking tool for managing monthly customer installments, payment schedules, and automated balance reminders.",
-    tags: ["React", "Firebase", "JavaScript"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "Superadmin Control Center",
-    category: "saas",
-    featured: false,
-    badge: "Admin Dashboard",
-    description: "Multi-tenant administration platform for monitoring server metrics, managing user permissions, and audit logs.",
-    tags: ["React", "Chart.js", "REST API"],
-    link: GITHUB_PROFILE_URL,
-    github: GITHUB_PROFILE_URL
-  },
-  {
-    name: "PK IT Jobs Platform",
-    category: "fullstack",
-    featured: false,
-    badge: "Job Engine",
-    description: "Aggregator system for tech roles across Pakistan with company profiles and specialized job filtering.",
-    tags: ["Laravel", "MySQL", "Tailwind CSS"],
     link: GITHUB_PROFILE_URL,
     github: GITHUB_PROFILE_URL
   }
@@ -308,6 +217,8 @@ const Projects = () => {
 
   const filteredProjects = useMemo(() => {
     return projectsData.filter((project) => {
+      if (!project.image) return false;
+
       let matchesCategory = true;
       if (selectedCategory === "featured") {
         matchesCategory = project.featured;
