@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowUp, Lock, Mail, Phone, ExternalLink, Sparkles, MapPin, CheckCircle } from "lucide-react";
+import { ArrowUp, Lock, Mail, Phone, Sparkles, MapPin } from "lucide-react";
 import "./App.css";
 
 const GithubIcon = ({ size = 15 }) => (
@@ -20,18 +20,7 @@ const internalNavLinks = [
   { label: "Direct Consultation", href: "#contact" },
 ];
 
-const internalServiceLinks = [
-  { label: "Full Stack Web Development", href: "#services" },
-  { label: "React & Next.js Developer for Hire", href: "#services" },
-  { label: "Laravel & PHP REST API Development", href: "#services" },
-  { label: "Student FYP Project Help Pakistan", href: "#services" },
-  { label: "Enterprise Dashboard Development", href: "#services" },
-  { label: "Website Speed & Performance Fix", href: "#services" },
-  { label: "Freelance Web Developer Pakistan", href: "#contact" },
-  { label: "Remote Software Engineer for Hire", href: "#contact" },
-];
-
-const externalAuthorityLinks = [
+const contactLinks = [
   {
     label: "GitHub Source Code",
     href: "https://github.com/syedsahilshah1",
@@ -46,11 +35,6 @@ const externalAuthorityLinks = [
     label: "Email: sahilkhan536ah@gmail.com",
     href: "mailto:sahilkhan536ah@gmail.com",
     icon: <Mail size={15} />,
-  },
-  {
-    label: "Official Netlify Production",
-    href: "https://sahilportfol.netlify.app/",
-    icon: <ExternalLink size={15} />,
   },
 ];
 
@@ -78,24 +62,23 @@ const Footer = () => {
           </button>
         </div>
 
-        {/* SEO Internal & External Link Hub */}
+        {/* Portfolio navigation and contact links */}
         <div className="footer-links-grid">
           <div className="footer-col-brand">
             <h3>
               <Sparkles size={20} color="#818cf8" />
-              SyedDev Solutions
+              SyedDev
             </h3>
             <p className="footer-col-desc">
-              Hire a full stack web developer in Pakistan — SyedDev Software Solutions by Syed Sahil Shah. Custom React, Next.js &amp; Laravel web apps, REST APIs, student FYP projects, enterprise dashboards, and remote software engineering.
+              A software engineering portfolio by Syed Sahil Shah, featuring selected web applications and project overviews.
             </p>
             <div className="footer-col-meta">
-              <span><MapPin size={14} style={{ display: "inline", marginRight: "4px" }} /> Pakistan & Remote Worldwide</span>
-              <span><CheckCircle size={14} style={{ display: "inline", marginRight: "4px" }} /> Verified Web & Software Agency</span>
+              <span><MapPin size={14} style={{ display: "inline", marginRight: "4px" }} /> Pakistan</span>
             </div>
           </div>
 
           <div className="footer-links-col">
-            <div className="footer-col-title">Internal Navigation</div>
+            <div className="footer-col-title">Explore</div>
             {internalNavLinks.map((link) => (
               <a key={link.label} href={link.href} className="footer-link-item">
                 {link.label}
@@ -104,17 +87,8 @@ const Footer = () => {
           </div>
 
           <div className="footer-links-col">
-            <div className="footer-col-title">Services & Offerings</div>
-            {internalServiceLinks.map((link) => (
-              <a key={link.label} href={link.href} className="footer-link-item">
-                {link.label}
-              </a>
-            ))}
-          </div>
-
-          <div className="footer-links-col">
-            <div className="footer-col-title">Authority & External Links</div>
-            {externalAuthorityLinks.map((link) => (
+            <div className="footer-col-title">Contact & Profiles</div>
+            {contactLinks.map((link) => (
               <a 
                 key={link.label} 
                 href={link.href} 

@@ -58,10 +58,10 @@ const Services = ({ onSelectService }) => {
   return (
     <section id="services" className="section-padding">
       <ScrollReveal direction="up" duration={0.6} className="section-header">
-        <span className="section-subtitle-badge">Web Development Services — SyedDev Pakistan</span>
-        <h2 className="section-title">Full Stack Web Development Services</h2>
+        <span className="section-subtitle-badge">What I can help with</span>
+        <h2 className="section-title">Development Services</h2>
         <p className="section-intro">
-          Hire a full stack web developer in Pakistan — React, Next.js, Laravel, PHP &amp; Firebase. SyedDev Software Solutions delivers custom web apps, REST APIs, student FYP projects, and enterprise dashboards. See <a href="#projects" style={{ color: "#818cf8", textDecoration: "underline" }}>project portfolio</a> or <a href="#contact" style={{ color: "#818cf8", textDecoration: "underline" }}>get a free quote</a>.
+          These are the types of development work I take on. Browse the <a href="#projects" style={{ color: "#818cf8", textDecoration: "underline" }}>project overviews</a> for examples, or <a href="#contact" style={{ color: "#818cf8", textDecoration: "underline" }}>contact me</a> to discuss a project.
         </p>
       </ScrollReveal>
 
