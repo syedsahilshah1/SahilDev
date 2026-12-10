@@ -55,7 +55,7 @@ const FAQ = () => {
           <span className="section-subtitle-badge">❓ Common Questions</span>
           <h2 id="faq-heading" className="section-title">Frequently Asked Questions</h2>
           <p className="section-intro">
-            Answers to common questions about <strong>web development services in Islamabad</strong>, <strong>web development in Rawalpindi</strong>, and across <strong>Pakistan</strong>. Get clarity on pricing, timelines, technologies, and hiring a freelance web developer.
+            Answers to common questions about project scope, communication, and the development process.
           </p>
         </div>
       </ScrollReveal>
