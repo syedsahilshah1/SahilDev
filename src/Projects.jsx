@@ -20,6 +20,13 @@ const projectsData = [
     badge: "Real Estate",
     image: "/projects/faisal-hills.webp",
     description: "Faisal Hills is a real estate website for booking plots and getting information about the society.",
+    caseStudy: {
+      summary: "A public-facing property portal that brings society information and plot-booking details together for prospective buyers.",
+      details: [
+        "The site is organized around two visitor needs: learning about the society and exploring the plot booking process.",
+        "The listed stack is Next.js, TypeScript, Laravel, and MySQL."
+      ]
+    },
     tags: ["Next Js", "Typescript", "Laravel", "Mysql"],
     link: "https://faisalhillsislamabadfh.com/",
     github: GITHUB_PROFILE_URL
@@ -31,6 +38,13 @@ const projectsData = [
     badge: "Real Estate",
     image: "/projects/faisal-heights-2.webp",
     description: "Official real estate portal for Faisal Heights luxury apartments in Block D, Faisal Hills Islamabad featuring unit comparisons, floor rates, and 6-year payment plans.",
+    caseStudy: {
+      summary: "An apartment information portal for visitors comparing units and reviewing pricing details.",
+      details: [
+        "The published project scope includes apartment unit comparisons, floor rates, and six-year payment plans.",
+        "These details give visitors the information needed to compare available options in one place."
+      ]
+    },
     tags: ["Real Estate", "Booking Portal", "Responsive Web", "UI/UX"],
     link: "https://faisalheights2.com/",
     github: GITHUB_PROFILE_URL
@@ -42,6 +56,13 @@ const projectsData = [
     badge: "Real Estate",
     image: "/projects/saffron-city.webp",
     description: "Official real estate portal for Saffron City Islamabad & Rawalpindi featuring residential and commercial plot details, payment plans, and project updates.",
+    caseStudy: {
+      summary: "A real estate portal presenting residential and commercial plot information alongside payment details and project updates.",
+      details: [
+        "The content covers both residential and commercial options, helping visitors find the information relevant to their interest.",
+        "Payment plans and updates are included as part of the project information."
+      ]
+    },
     tags: ["Real Estate", "Web Portal", "Payment Plans", "Responsive UI"],
     link: "https://saffroncity.org/",
     github: GITHUB_PROFILE_URL
@@ -53,6 +74,13 @@ const projectsData = [
     badge: "Live Product",
     image: "/projects/jobs-daily-pk.webp",
     description: "Full-fledged recruitment and career portal connecting job seekers with employers featuring resume uploads and job alerts.",
+    caseStudy: {
+      summary: "A recruitment portal connecting job seekers and employers through job discovery and application-related features.",
+      details: [
+        "The listed features include resume uploads and job alerts, supporting candidates as they look for relevant openings.",
+        "The project is built with Laravel, PHP, MySQL, and Bootstrap."
+      ]
+    },
     tags: ["Laravel", "PHP", "MySQL", "Bootstrap"],
     link: "https://jobsdaily.pk/",
     github: GITHUB_PROFILE_URL
@@ -64,6 +92,13 @@ const projectsData = [
     badge: "SaaS App",
     image: "/projects/sahildev-hrm.webp",
     description: "Human Resource Management system for tracking employee attendance, payroll processing, leave requests, and performance metrics.",
+    caseStudy: {
+      summary: "An HR management system that brings common employee administration tasks into one application.",
+      details: [
+        "The listed scope covers attendance tracking, payroll processing, leave requests, and performance metrics.",
+        "The portfolio lists React, Firebase, and Tailwind CSS for this project."
+      ]
+    },
     tags: ["React", "Firebase", "Tailwind CSS"],
     link: "https://sahil-dev-hrm.vercel.app/",
     github: GITHUB_PROFILE_URL
@@ -75,6 +110,13 @@ const projectsData = [
     badge: "AI Medical",
     image: "/projects/ai-healthcare.webp",
     description: "AI-based healthcare navigation tool for initial symptom assessment and doctor recommendation in Pakistan.",
+    caseStudy: {
+      summary: "A healthcare navigation prototype designed to guide users from an initial symptom assessment toward a doctor recommendation.",
+      details: [
+        "The project is an informational navigation tool, not a medical diagnosis or substitute for professional care.",
+        "The listed implementation uses React, an AI integration, Tailwind CSS, and Vite."
+      ]
+    },
     tags: ["React", "AI Integration", "Tailwind", "Vite"],
     link: "https://aihealthnavigate.lovable.app/",
     github: GITHUB_PROFILE_URL
@@ -86,6 +128,13 @@ const projectsData = [
     badge: "AI Tool",
     image: "/projects/smart-ai-app.webp",
     description: "Multi-utility AI web application providing smart assistant solutions, text processing, and interactive AI responses.",
+    caseStudy: {
+      summary: "A browser-based collection of AI utilities for assistant-style interactions and text processing.",
+      details: [
+        "The project combines multiple utilities in one application rather than focusing on a single text task.",
+        "The listed stack includes React, the OpenAI API, Vite, and CSS."
+      ]
+    },
     tags: ["React", "OpenAI API", "Vite", "CSS3"],
     link: "https://smartai-hx1y.vercel.app/",
     github: GITHUB_PROFILE_URL
@@ -97,6 +146,13 @@ const projectsData = [
     badge: "Innovative Design Co.",
     image: "/projects/rescue-1122.webp",
     description: "Emergency dispatch and station management dashboard prototype developed at Innovative Design Company for Rescue 1122 Kohat Division operations.",
+    caseStudy: {
+      summary: "A prototype operations dashboard for emergency dispatch and station management in the Rescue 1122 Kohat Division context.",
+      details: [
+        "The described scope includes real-time tracking for dispatch monitoring and analytics widgets for station incident management.",
+        "The portfolio lists React, Firebase, analytics, and Leaflet maps among the technologies used."
+      ]
+    },
     tags: ["React", "Firebase", "Analytics", "Leaflet Maps"],
     link: "https://rescue-1122-kohat-division-prototyp.vercel.app/",
     github: GITHUB_PROFILE_URL
@@ -108,6 +164,13 @@ const projectsData = [
     badge: "Education",
     image: "/projects/srms.webp",
     description: "Comprehensive Web Application for academic institutions to manage student enrollment, course grading, and transcripts.",
+    caseStudy: {
+      summary: "A student record management application for organizing enrollment and academic records.",
+      details: [
+        "The described workflows include student enrollment, course grading, and transcript management.",
+        "The project is listed as using React, Vite, Firebase, and CSS Modules."
+      ]
+    },
     tags: ["React", "Vite", "Firebase", "CSS Modules"],
     link: "https://student-record-management-system-iota.vercel.app/",
     github: GITHUB_PROFILE_URL
@@ -119,6 +182,13 @@ const projectsData = [
     badge: "Business SaaS",
     image: "/projects/pos-mart.webp",
     description: "Point of Sale retail management software for barcode scanning, receipt generation, and inventory ledger tracking.",
+    caseStudy: {
+      summary: "A retail point-of-sale application centered on checkout and inventory record keeping.",
+      details: [
+        "The described features include barcode scanning, receipt generation, and an inventory ledger.",
+        "The portfolio lists PHP, Laravel, MySQL, and JavaScript for the project."
+      ]
+    },
     tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
     link: GITHUB_PROFILE_URL,
     github: GITHUB_PROFILE_URL
@@ -304,6 +374,18 @@ const Projects = () => {
 
               <h3 className="project-title">{proj.name}</h3>
               <p className="project-description">{proj.description}</p>
+
+              <details className="project-case-study">
+                <summary>Project overview</summary>
+                <div className="project-case-study-content">
+                  <p>{proj.caseStudy.summary}</p>
+                  <ul>
+                    {proj.caseStudy.details.map((detail) => (
+                      <li key={detail}>{detail}</li>
+                    ))}
+                  </ul>
+                </div>
+              </details>
 
               <ProjectTags tags={proj.tags} />
 
