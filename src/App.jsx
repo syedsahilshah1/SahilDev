@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion as Motion, useScroll, useSpring } from "framer-motion";
 import StarryBackground from "./StarryBackground";
 import VideoStatusPopup from "./VideoStatusPopup";
 import CustomCursor from "./CustomCursor";
@@ -107,7 +107,7 @@ function App() {
     <div style={{ position: "relative", minHeight: "100vh" }}>
       <CustomCursor />
       <StarryBackground />
-      <motion.div
+      <Motion.div
         style={{
           scaleX,
           position: "fixed",

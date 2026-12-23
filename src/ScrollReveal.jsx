@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 
 const variantsMap = {
   up: {
@@ -49,7 +49,7 @@ const ScrollReveal = ({
   const selectedVariant = variantsMap[direction] || variantsMap.up;
 
   return (
-    <motion.div
+    <Motion.div
       initial="hidden"
       whileInView="visible"
       whileHover={hover ? { y: -8, scale: 1.02, transition: { duration: 0.25, ease: "easeOut" } } : undefined}
@@ -65,7 +65,7 @@ const ScrollReveal = ({
       {...props}
     >
       {children}
-    </motion.div>
+    </Motion.div>
   );
 };
 

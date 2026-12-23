@@ -76,12 +76,12 @@ const cvDocuments = [
 ];
 
 const HireMe = () => {
-  const handleHireInquiry = (roleTitle) => {
+  const getHireInquiryHref = (roleTitle) => {
     const subject = encodeURIComponent(`Opportunity Inquiry: ${roleTitle} - Sahil Syed`);
     const body = encodeURIComponent(
       `Hi Sahil,\n\nI reviewed your portfolio and would like to discuss a ${roleTitle.toLowerCase()} opportunity.\n\nCompany / Team:\nRole Details:\nTimeline:\n\nLooking forward to speaking!`
     );
-    window.location.href = `mailto:sahilkhan536ah@gmail.com?subject=${subject}&body=${body}`;
+    return `mailto:sahilkhan536ah@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -174,14 +174,13 @@ const HireMe = () => {
                 </ul>
               </div>
 
-              <button
-                type="button"
-                onClick={() => handleHireInquiry(item.title)}
+              <a
+                href={getHireInquiryHref(item.title)}
                 className="btn-hire-action"
               >
                 <Mail size={16} />
                 <span>Discuss This Role</span>
-              </button>
+              </a>
             </div>
           </ScrollReveal>
         ))}

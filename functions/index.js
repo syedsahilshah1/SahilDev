@@ -19,9 +19,8 @@ const transporter = nodemailer.createTransport({
 
 exports.sendOrderNotification = functions.firestore
   .document("orders/{orderId}")
-  .onCreate(async (snap, context) => {
+  .onCreate(async (snap) => {
     const orderData = snap.data();
-    const orderId = snap.id;
 
     if (!gmailEmail || !gmailPassword) {
       console.warn("Gmail SMTP credentials are not configured. Skipping email dispatch.");

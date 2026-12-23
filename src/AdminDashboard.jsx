@@ -2,7 +2,6 @@ import React, { useState, useEffect } from "react";
 import { auth, db } from "./firebase";
 import { 
   signInWithEmailAndPassword, 
-  createUserWithEmailAndPassword,
   signOut, 
   onAuthStateChanged, 
   sendPasswordResetEmail 
@@ -160,7 +159,7 @@ const AdminDashboard = () => {
   };
 
   const handleToggleBlogPublished = async (blog) => {
-    try { await updateDoc(doc(db, "blogs", blog.id), { published: !blog.published }); } catch (err) { alert("Update failed."); }
+    try { await updateDoc(doc(db, "blogs", blog.id), { published: !blog.published }); } catch { alert("Update failed."); }
   };
 
   // FAQ CRUD
@@ -186,7 +185,7 @@ const AdminDashboard = () => {
   };
 
   const handleToggleFaqPublished = async (faq) => {
-    try { await updateDoc(doc(db, "faqs", faq.id), { published: !faq.published }); } catch (err) { alert("Update failed."); }
+    try { await updateDoc(doc(db, "faqs", faq.id), { published: !faq.published }); } catch { alert("Update failed."); }
   };
 
   const handleLogin = async (e) => {
@@ -208,35 +207,6 @@ const AdminDashboard = () => {
         setLoginError("Invalid credentials or account not registered in Firebase Auth yet. Use 'Create Admin Account' below if this is your first time, or 'Forgot Password' to reset.");
       } else {
         setLoginError("Authentication failed: " + err.message);
-      }
-    } finally {
-      setLoginLoading(false);
-    }
-  };
-
-  const handleRegisterAdmin = async () => {
-    if (!email.trim() || !password) {
-      setLoginError("Please enter both email and password to create an admin account.");
-      return;
-    }
-    if (password.length < 6) {
-      setLoginError("Password must be at least 6 characters long.");
-      return;
-    }
-
-    setLoginLoading(true);
-    setLoginError("");
-    setResetMessage("");
-
-    try {
-      await createUserWithEmailAndPassword(auth, email.trim(), password);
-      setResetMessage("Admin account created & authenticated successfully!");
-    } catch (err) {
-      console.error("Account creation error: ", err);
-      if (err.code === "auth/email-already-in-use") {
-        setLoginError("This email is already registered in Firebase. If you forgot your password, click 'Forgot Password?' below.");
-      } else {
-        setLoginError("Failed to create admin account: " + err.message);
       }
     } finally {
       setLoginLoading(false);
@@ -466,7 +436,6 @@ const AdminDashboard = () => {
   }
 
   const pendingOrdersCount = orders.filter(o => o.status === "Pending").length;
-  const inProgressOrdersCount = orders.filter(o => o.status === "In Progress").length;
   const completedOrdersCount = orders.filter(o => o.status === "Completed").length;
 
   return (

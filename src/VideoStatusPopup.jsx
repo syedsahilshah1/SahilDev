@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { X, Briefcase, ExternalLink, UserCheck, FileText } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion as Motion, AnimatePresence } from "framer-motion";
 import "./App.css";
 
 const cvPdfPath = "/Black Purple and White Modern Professional Software Engineer CV (1).pdf";
@@ -15,7 +15,7 @@ const VideoStatusPopup = () => {
   return (
     <AnimatePresence>
       {isOpen ? (
-        <motion.div
+        <Motion.div
           initial={{ opacity: 0, y: 50, scale: 0.9 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 50, scale: 0.9 }}
@@ -83,10 +83,10 @@ const VideoStatusPopup = () => {
               </a>
             </div>
           </div>
-        </motion.div>
+        </Motion.div>
       ) : (
         /* Minimized Floating Bubble - Direct Navigation to #hire-me on click */
-        <motion.div
+        <Motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.8 }}
@@ -106,7 +106,7 @@ const VideoStatusPopup = () => {
           <div className="minimized-icon-box">
             <UserCheck size={16} color="#818cf8" />
           </div>
-        </motion.div>
+        </Motion.div>
       )}
     </AnimatePresence>
   );
