@@ -23,5 +23,9 @@ dist-ssr
 *.sw?
 
 # Environment variables (never commit secrets)
+.env
+.env.*
+functions/.env
+functions/.env.*
 .env.*.local
 config.bat
