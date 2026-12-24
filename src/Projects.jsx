@@ -36,6 +36,7 @@ const projectsData = [
     category: "fullstack",
     featured: true,
     badge: "Real Estate",
+    image: "/projects/faisal-town-phase-2.jpg",
     description: "Real estate information portal for Faisal Town Phase 2, featuring project blocks, plot prices, master plan, and booking details.",
     caseStudy: {
       summary: "A public-facing property portal presenting key Faisal Town Phase 2 project information for prospective buyers.",
