@@ -32,6 +32,23 @@ const projectsData = [
     github: GITHUB_PROFILE_URL
   },
   {
+    name: "Faisal Town Phase 2",
+    category: "fullstack",
+    featured: true,
+    badge: "Real Estate",
+    description: "Real estate information portal for Faisal Town Phase 2, featuring project blocks, plot prices, master plan, and booking details.",
+    caseStudy: {
+      summary: "A public-facing property portal presenting key Faisal Town Phase 2 project information for prospective buyers.",
+      details: [
+        "Visitors can explore project blocks, plot prices, master plan information, and booking details.",
+        "The project is built with Next.js, Laravel, and MySQL."
+      ]
+    },
+    tags: ["Next.js", "Laravel", "MySQL", "Real Estate"],
+    link: "https://www.faisaltownphase2.org.pk/",
+    github: GITHUB_PROFILE_URL
+  },
+  {
     name: "Faisal Heights Islamabad",
     category: "fullstack",
     featured: true,
@@ -287,8 +304,6 @@ const Projects = () => {
 
   const filteredProjects = useMemo(() => {
     return projectsData.filter((project) => {
-      if (!project.image) return false;
-
       let matchesCategory = true;
       if (selectedCategory === "featured") {
         matchesCategory = project.featured;

@@ -562,6 +562,14 @@ body {
     gap: 3rem;
   }
 
+  .hero-visual-container {
+    grid-row: 1;
+  }
+
+  .hero-text-content {
+    grid-row: 2;
+  }
+
   .hero-title {
     font-size: 3rem;
   }
